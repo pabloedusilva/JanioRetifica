@@ -3,9 +3,9 @@ import type { InputHTMLAttributes, ReactNode } from 'react'
 interface CampoProps extends InputHTMLAttributes<HTMLInputElement> {
   id: string
   rotulo: string
-  erro?: string
-  ajuda?: string
-  icone?: ReactNode
+  erro?: string | undefined
+  ajuda?: string | undefined
+  icone?: ReactNode | undefined
 }
 
 /** Campo rotulado com mensagem de erro associada para leitores de tela. */

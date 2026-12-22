@@ -31,7 +31,7 @@ const ICONES_GRUPOS: Record<GrupoServicoId, typeof Cog> = {
 
 interface ItemServicoProps {
   servico: ServicoCatalogo
-  item?: ItemOrcamento
+  item?: ItemOrcamento | undefined
   alternar: (servico: ServicoCatalogo, selecionado: boolean) => void
   atualizarItem: (servicoId: string, alteracao: Partial<ItemOrcamento>) => void
 }
