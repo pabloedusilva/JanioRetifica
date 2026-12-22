@@ -8,29 +8,30 @@ interface TelaInicialProps {
 }
 
 /**
- * Tela de abertura intencionalmente simples: saudação, data e uma única ação
- * principal. A marca identifica a oficina sem competir com o botão Novo.
+ * Tela de abertura intencionalmente simples: marca e data no topo, saudação
+ * ao centro e uma única ação principal para começar o atendimento.
  */
 export function TelaInicial({ aoIniciar }: TelaInicialProps) {
   const agora = useDataAtual()
+  const hojeISO = dataHojeISO(agora)
 
   return (
     <main className="tela-inicial">
       <header className="tela-inicial__topo">
         <Marca />
-        <div className="tela-inicial__saudacao">
-          <p>{saudacaoAtual(agora)}</p>
-          <time dateTime={dataHojeISO(agora)}>{formatarDataExtensa(dataHojeISO(agora))}</time>
-        </div>
+        <time className="tela-inicial__data" dateTime={hojeISO}>
+          {formatarDataExtensa(hojeISO)}
+        </time>
       </header>
 
       <section className="tela-inicial__acao" aria-label="Novo orçamento">
+        <h1 className="tela-inicial__saudacao">{saudacaoAtual(agora)}</h1>
+        <p className="tela-inicial__apoio">Pronto para montar um novo orçamento?</p>
         <button type="button" className="botao-novo" onClick={aoIniciar} autoFocus>
           <span className="botao-novo__icone" aria-hidden="true">
-            <Plus size={42} strokeWidth={1.8} />
+            <Plus size={22} strokeWidth={2.2} />
           </span>
-          <span>Novo</span>
-          <small>orçamento</small>
+          <span>Novo orçamento</span>
         </button>
       </section>
     </main>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jânio Retífica">
-  <rect width="64" height="64" rx="14" fill="#171512"/>
-  <path d="M14 47h36" stroke="#c79a3b" stroke-width="3" stroke-linecap="round"/>
-  <text x="32" y="39" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#fffaf0">JR</text>
+  <rect width="64" height="64" rx="14" fill="#171717"/>
+  <path d="M18 16h28" stroke="#c9a24b" stroke-width="3" stroke-linecap="round"/>
+  <text x="32" y="47" text-anchor="middle" font-family="system-ui, sans-serif" font-size="27" font-weight="650" fill="#ffffff">J</text>
 </svg>
