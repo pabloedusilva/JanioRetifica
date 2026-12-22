@@ -548,6 +548,7 @@ a {
 .opcao-motor.selecionada {
   border-color: var(--preto);
   background: var(--dourado-fundo);
+  box-shadow: inset 0 0 0 1px var(--preto);
 }
 
 .opcao-motor small {
@@ -676,6 +677,8 @@ a {
 
 .servico__selecao input {
   position: absolute;
+  width: 1px;
+  height: 1px;
   opacity: 0;
   pointer-events: none;
 }
@@ -780,7 +783,10 @@ a {
 
 .opcao-medida input {
   position: absolute;
+  width: 1px;
+  height: 1px;
   opacity: 0;
+  pointer-events: none;
 }
 
 .opcao-medida span {
@@ -830,7 +836,7 @@ a {
 
 .acoes-etapa__grupo {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.7rem;
 }
 
@@ -1196,6 +1202,7 @@ a {
 
   .acoes-etapa__grupo {
     flex: 1;
+    flex-wrap: wrap;
   }
 
   .acoes-etapa__grupo .botao {

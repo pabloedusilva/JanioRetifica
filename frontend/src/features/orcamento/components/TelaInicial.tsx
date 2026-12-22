@@ -27,7 +27,7 @@ export function TelaInicial({ aoIniciar }: TelaInicialProps) {
       <section className="tela-inicial__acao" aria-label="Novo orçamento">
         <h1 className="tela-inicial__saudacao">{saudacaoAtual(agora)}</h1>
         <p className="tela-inicial__apoio">Pronto para montar um novo orçamento?</p>
-        <button type="button" className="botao-novo" onClick={aoIniciar} autoFocus>
+        <button type="button" className="botao-novo" onClick={aoIniciar}>
           <span className="botao-novo__icone" aria-hidden="true">
             <Plus size={22} strokeWidth={2.2} />
           </span>
